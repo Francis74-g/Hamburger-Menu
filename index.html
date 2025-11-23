@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamburger Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation bar -->
+    <div class="navbar">            
+        <a href="#" class="logo">My website</a>
+        
+        <!--Hamburger Icon-->
+        
+            <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i> 
+            
+      
+
+        <!--Navigation menu-->
+        <div id="menu" class="menu">
+         <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+        </div>
+    </div>
+
+    <!--Main content Section-->
+    <div class="content">
+        <h1>Welcome to my website</h1>
+        <p>This is a simple webpage to demonstrate a 
+            responsive navigation bar.</p>
+    </div>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('menu');
+            menu.classList.toggle('active');
+        }
+    </script>
+
+</body>
+</html>
